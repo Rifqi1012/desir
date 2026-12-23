@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="provider_diagnostics_title">Provider Diagnostics</string>
+    <string name="native_diagnostics_title">Development · Native diagnostics</string>
+    <string name="native_loading">Starting the native core…</string>
+    <string name="native_core_ready">Core %1$s · bridge revision %2$d</string>
+    <string name="native_demo_sync">Sync example (basis points): %1$d</string>
+    <string name="native_demo_async">Async example (basis points): %1$d</string>
+</resources>

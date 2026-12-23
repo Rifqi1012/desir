@@ -1,0 +1,6 @@
+[bindings.kotlin]
+package_name = "com.desir.music.nativecore.generated"
+cdylib_name = "desir_core"
+android_cleaner = true
+generate_immutable_records = true
+kotlin_target_version = "2.1.21"

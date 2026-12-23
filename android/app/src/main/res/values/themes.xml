@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launch_background">#F5F7FD</color>
+    <color name="launcher_background">#0C0D12</color>
+
+    <style name="Theme.Desir" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/launch_background</item>
+    </style>
+</resources>
